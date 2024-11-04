@@ -6,7 +6,7 @@ https://docs.wpilib.org/en/stable/docs/software/dashboards/advantagescope.html
 
 ## roadmap
 
-0. figure out why this bage
+0. figure out why this page wont look the way I want
 
 
 1. get python deployed to the robot (`print("hello world")`)
