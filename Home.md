@@ -1,7 +1,7 @@
-## links:
+## links
 ### found this page, looked like it might have some useful sources for control loop implementation:
 https://www.chiefdelphi.com/t/anyone-use-a-custom-pid-loop-with-feed-forward-in-2019/359040
-### I think this will be very important to set up this year
+### I think this will be very important to set up this year:
 https://docs.wpilib.org/en/stable/docs/software/dashboards/advantagescope.html
 
 ## roadmap
